@@ -8,7 +8,7 @@ VBANext has been ported to libsnes for this specific purpose.
 
 The libsnes port of VBANext is known to work on the following operating systems/machines:
 
-* MacOSX (Intel and PPC-based processors)
+* MacOS X (Intel and PPC-based processors)
 * Windows (x86 and x86_64)
 * Linux (x86 and x86_64)
 
