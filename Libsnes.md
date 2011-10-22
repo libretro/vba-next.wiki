@@ -15,5 +15,7 @@ The libsnes port of VBANext is known to work on the following operating systems/
 ## What are the advantages of libsnes?
 
 * The emulator will work on SSNES and it will benefit from all the exclusive features of SSNES - real-time Braid-style rewind, multiple shaders (FBO mode), RSound (remote network sound support),  Movie recording (x264), cross-platform Netplay, etc.
+* Ability to choose from multiple video drivers (Direct3D, OpenGL, SDL, XVideo, etc.)
+* Ability to choose from multiple audio drivers (OpenAL, XAudio2, DirectSound, ALSA, OSS, PulseAudio, etc)
 * PORMOS - Port Once, Runs on Many OSes
 * Truly portable - your emulator is contained within a dynamic library (DLL on Windows, SO on UNIX-based operating systems)
