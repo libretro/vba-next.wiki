@@ -1,6 +1,6 @@
 # What is libsnes?
 
-Libsnes allows us to make a dynamic library of an emulator that will run on the portable emulator frontend SSNES. VBANext has been ported to libsnes for this specific purpose.
+Libsnes allows us to make a dynamic library of an emulator that will run on the portable multi-emulator frontend SSNES. VBANext has been ported to libsnes for this specific purpose.
 
 ## Runs on
 
