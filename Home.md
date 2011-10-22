@@ -11,7 +11,7 @@ VBANext is an emulator that runs games made for the following handheld systems:
 VBANext runs on the following systems:
 
 * PlayStation3 (Custom firmware/Jailbreak)
-* PC (Windows/MacOSX/Linux - x86 and x86_64 - through [libsnes](https://github.com/twinaphex/vba-next/wiki/Libsnes) )
+* PC (Windows/MacOSX/Linux - x86 and x86_64 - through [libsnes](https://github.com/twinaphex/vba-next/wiki/Libsnes))
 
 ## Based on
 
