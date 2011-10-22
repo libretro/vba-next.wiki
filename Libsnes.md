@@ -15,7 +15,7 @@ The libsnes port of [VBANext](https://github.com/twinaphex/vba-next/wiki) is kno
 ## What are the advantages of libsnes?
 
 * The emulator will work on SSNES and it will benefit from all the exclusive features of SSNES
-* real-time Braid-style rewind, multiple shaders (FBO mode), RSound (remote network sound support),  Movie recording (x264), cross-platform Netplay, etc.
+** real-time Braid-style rewind, multiple shaders (FBO mode), RSound (remote network sound support),  Movie recording (x264), cross-platform Netplay, etc.
 * Ability to choose from multiple premade video drivers (Direct3D, OpenGL, SDL, XVideo, etc.)
 * Ability to choose from multiple premade audio drivers (OpenAL, XAudio2, DirectSound, ALSA, OSS, PulseAudio, etc)
 * No need to write your own GUI - SSNES-Phoenix already covers that.
