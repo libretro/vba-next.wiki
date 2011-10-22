@@ -2,11 +2,11 @@
 
 Libsnes allows us to make a dynamic library of an emulator that will run on the portable multi-emulator frontend SSNES. This way, we can run multiple emulators through one single frontend.
 
-VBANext has been ported to libsnes for this specific purpose.
+[VBANext](https://github.com/twinaphex/vba-next/wiki) has been ported to libsnes for this specific purpose.
 
 ## Runs on
 
-The libsnes port of VBANext is known to work on the following operating systems/machines:
+The libsnes port of [VBANext](https://github.com/twinaphex/vba-next/wiki) is known to work on the following operating systems/machines:
 
 * MacOS X (Intel and PPC-based processors)
 * Windows (x86 and x86_64)
