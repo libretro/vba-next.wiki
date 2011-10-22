@@ -1,3 +1,4 @@
+![VBANext logo](http://github.com/twinaphex/vba-next/wiki/vbanext-logo.png)
 # What is libsnes?
 
 Libsnes allows us to make a dynamic library of an emulator that will run on the portable multi-emulator frontend SSNES. This way, we can run multiple emulators through one single frontend.
