@@ -16,4 +16,4 @@ The libsnes port of VBANext is known to work on the following operating systems/
 
 * Will work on SSNES and the emulator will benefit from all the exclusive features of SSNES
 * PORMOS - Port Once, Runs on Many OSes
-* Truly portable - your emulator is contained within a dynamic library (DLL on Windows, .so on UNIX-based operating systems)
+* Truly portable - your emulator is contained within a dynamic library (DLL on Windows, SO on UNIX-based operating systems)
